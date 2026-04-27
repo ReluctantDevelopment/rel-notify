@@ -1,0 +1,56 @@
+<body>
+    <div class="notifymain"></div>
+    <div class="settings-overlay" id="settingsOverlay">
+        <div class="settings-container">
+            <div class="settings-header">
+                <h2>Notifications</h2>
+                <button class="settings-close" id="settingsClose">&#x2715;</button>
+            </div>
+            <div class="settings-content">
+                <div class="setting-group">
+                    <label>Style</label>
+                    <div class="style-grid">
+                        <div class="style-option" data-style="modern"><span>Modern</span></div>
+                        <div class="style-option" data-style="classic"><span>Classic</span></div>
+                        <div class="style-option" data-style="minimal"><span>Minimal</span></div>
+                        <div class="style-option" data-style="gaming"><span>Gaming</span></div>
+                        <div class="style-option" data-style="glass"><span>Prodigy</span></div>
+                        <div class="style-option" data-style="neon"><span>Neon</span></div>
+                    </div>
+                </div>
+                <div class="setting-group">
+                    <label>Position</label>
+                    <select id="positionSelect">
+                        <option value="top-right">Top Right</option>
+                        <option value="top-left">Top Left</option>
+                        <option value="bottom-right">Bottom Right</option>
+                        <option value="bottom-left">Bottom Left</option>
+                        <option value="center">Center</option>
+                    </select>
+                </div>
+                <div class="setting-group">
+                    <label>Animation Speed</label>
+                    <select id="animationSpeed">
+                        <option value="slow">Slow</option>
+                        <option value="normal">Normal</option>
+                        <option value="fast">Fast</option>
+                    </select>
+                </div>
+                <div class="setting-group">
+                    <label>Duration</label>
+                    <div class="duration-container">
+                        <input type="range" id="durationSlider" min="1000" max="10000" value="2500" step="500">
+                        <span id="durationValue">2.5s</span>
+                    </div>
+                </div>
+            </div>
+            <div class="settings-footer">
+                <button class="btn-reset" id="resetBtn">Reset</button>
+                <button class="btn-test" id="testBtn">Preview</button>
+            </div>
+        </div>
+    </div>
+    <link rel="stylesheet" href="style.css">
+    <script src="https://code.jquery.com/jquery-3.6.0.min.js"></script>
+    <script src="script.js"></script>
+</body>
